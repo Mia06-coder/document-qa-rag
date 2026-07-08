@@ -10,3 +10,4 @@ uvicorn
 sentence-transformers
 pytest
 langchain-huggingface
+langchain_chroma
